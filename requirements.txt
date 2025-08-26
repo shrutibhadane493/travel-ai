@@ -1,0 +1,11 @@
+ibm-watson
+ibm-cloud-sdk-core
+ibm-generative-ai
+notebook
+pandas
+numpy
+requests
+flask
+matplotlib
+scikit-learn
+transformers
